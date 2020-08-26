@@ -45,5 +45,6 @@
 - Introduction to Geospatial Data Analysis with Python ([video](https://www.youtube.com/watch?v=kJXUUO5M4ok&feature=youtu.be)) [Code](https://github.com/geopandas/scipy2018-geospatial-data)
 - [Análisis de imágenes de satélite con Python notebooks](https://www.unigis.es/webinar-analisis-de-imagenes-de-satelite-con-python-notebooks/) [Video](https://vimeo.com/427998599) [Code](https://github.com/ramiroaznar/ndvi-analysis)
 - [Geographic Data Science](http://darribas.org/gds19/)
+- [GEOG 585: Open Web Mapping](https://www.e-education.psu.edu/geog585/node/508)
  
 
