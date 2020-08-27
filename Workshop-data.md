@@ -10,3 +10,4 @@ Global Forest Watch  [Intact Forest Landscapes](http://data.globalforestwatch.or
 # Killed journalist
 
 [UNESCO Journalist safety observatory](https://en.unesco.org/themes/safety-journalists/observatory)
+[Comittee to Protect Journalists data](https://cpj.org/data/killed/)
