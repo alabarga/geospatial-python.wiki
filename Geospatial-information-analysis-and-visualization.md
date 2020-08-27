@@ -1,3 +1,5 @@
+# Geospatial information analysis and visualization
+
 ## Maps and spatial information within the **Exposing the invisible Kit**
 
 - [Using Maps to See Beyond the Obvious](https://kit.exposingtheinvisible.org/en/how/maps.html)
