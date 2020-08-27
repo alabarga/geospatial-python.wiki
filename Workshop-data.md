@@ -23,4 +23,4 @@ https://www.theguardian.com/environment/ng-interactive/2017/jul/13/the-defenders
 
 https://www.sciencedirect.com/science/article/pii/S0959378020301424
 
-[Global Atlas of Environmental Justice](https://ejatlas.org/) [Crawler](https://github.com/maraweiss/mining-conflicts/tree/master/ejatlasCrawler)
+[Global Atlas of Environmental Justice](https://ejatlas.org/) - [Crawler](https://github.com/maraweiss/mining-conflicts/tree/master/ejatlasCrawler)
