@@ -1,6 +1,4 @@
-# geospatial-python
-
-## Exposing the invisible Kit
+## Maps and spatial information within the **Exposing the invisible Kit**
 
 - [Using Maps to See Beyond the Obvious](https://kit.exposingtheinvisible.org/en/how/maps.html)
 - [Maps for advocacy](https://exposingtheinvisible.org/resources/maps-advocacy) [Booklet](https://www.civicspace.eu/upload/library/maps-for-advocacy-5d628d1228e69.pdf)
