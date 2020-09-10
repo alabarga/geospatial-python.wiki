@@ -47,6 +47,7 @@
 - [Geographic Data Science](http://darribas.org/gds19/)
 - [GEOG 585: Open Web Mapping](https://www.e-education.psu.edu/geog585/node/508)
 - [SchoolofdataIntroduction to mapping](https://schoolofdata.org/courses/#GentleIntroMapping)
+- [Interactive maps with Python](https://blog.prototypr.io/interactive-maps-with-python-part-1-aa1563dbe5a9)
  
 
 
