@@ -35,3 +35,10 @@ https://www.theguardian.com/environment/ng-interactive/2017/jul/13/the-defenders
 https://www.sciencedirect.com/science/article/pii/S0959378020301424
 
 [Global Atlas of Environmental Justice](https://ejatlas.org/) - [Crawler](https://github.com/maraweiss/mining-conflicts/tree/master/ejatlasCrawler)
+
+## Marine traffic
+https://www.marinetraffic.com/en/ais/home/centerx:-66.0/centery:37.8/zoom:4
+
+https://www.marinetraffic.com/getData/get_data_json_4/z:4/X:1/Y:2/station:0
+https://www.marinetraffic.com/getData/get_data_json_4/z:4/X:1/Y:3/station:0
+https://www.marinetraffic.com/en/reports?asset_type=vessels&columns=flag,shipname,photo,recognized_next_port,reported_eta,reported_destination,current_port,imo,ship_type,show_on_live_map,time_of_latest_position,lat_of_latest_position,lon_of_latest_position
