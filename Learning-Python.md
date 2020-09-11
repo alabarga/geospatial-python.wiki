@@ -1,8 +1,10 @@
-Python is one of the most popular programming languages for data journalists, and it is useful for scraping websites as well as cleaning and analyzing data. Here are some resources for learning to code in Python. 
+Python is one of the most popular programming languages for data journalists and hacktivists, and it is useful for scraping websites as well as cleaning, analyzing and visualizing data. Here are some resources for learning to code in Python. 
 
 [A Byte of Python](https://python.swaroopch.com/) is an online book dedicated to the basics of Python. It is targeted at those with little to no experience with the language. It also comes with a [GitHub repository](https://github.com/swaroopch/byte-of-python) with exercises. 
 
 Datajournalism.com offers this introductory [Python tutorial for journalists](https://datajournalism.com/watch/python-for-journalists) using Jupyter Notebook  taught by Dutch data journalist Winny de Jong.
+
+[Coding for journalist](https://coding-for-journalists.readthedocs.io/en/latest/) is another introduction to coding and the Python programming language for journalists. It is designed for people who have some grounding in data journalism already and experience with spreadsheets and databases.
 
 [First Python Notebook](https://www.firstpythonnotebook.org/) is a step-by-step guide to python designed for beginners by Los Angeles Times editor and long-time data journalism Ben Welsh.
 
