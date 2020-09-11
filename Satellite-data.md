@@ -1,6 +1,8 @@
-There are many sources of satellite data you can use depending on your needs. Some platforms will let you view the data in your browser, some offer download options so you can process it and extract meaningful insights. Some focus on open (free) satellite imagery, some focus on the highest resolution satellite imagery available for purchase.If you are wondering which providers has the most up-to-date satellite imagery, the highest resolution, or the largest library for open data, we have answers.
+There are many sources of satellite data you can use depending on your needs. Some platforms will let you view the data in your browser, some offer download options so you can process it and extract meaningful insights. Some focus on open (free) satellite imagery, some focus on the highest resolution satellite imagery available for purchase. If you are wondering which providers has the most up-to-date satellite imagery, the highest resolution, or the largest library for open data, this is a good summary.
 
 ![Sentinel](https://images.ctfassets.net/qfhr9fiom9gi/4BwxO07fpX6sqOuszlX2Rs/92a5cc8eade3ceb3541a430a7b246fc6/1_a34gMAt8DsAoi2obpChRQA.png)
+
+![](https://raw.githubusercontent.com/alabarga/geospatial-python/master/img/satellite_data_sources.png)
 
 ## Sentinel-2
 
