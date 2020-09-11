@@ -3,6 +3,8 @@
 
 ## Sentinel-2
 
+![Sentinel2 bands](https://miro.medium.com/max/573/1*mlkdcjnB6NMAyYF8R6kFTA.png)
+
 ![Sentinel2 bands](https://raw.githubusercontent.com/paumillet/tutorial/e6db58e6b5ed034c019627f2cc99b2874bec9c08/sentinelsat/media/sentinel2_bands.png)
 
 
