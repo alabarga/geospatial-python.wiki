@@ -39,4 +39,5 @@ By comparing conspiciously blanked-out areas on Baidu Maps to the corresponding 
 
 Buzzfeednews used those locations to find a network of buildings bearing the hallmarks of prisons and internment camps in Xinjiang. [Read more](https://www.buzzfeednews.com/article/alison_killing/satellite-images-investigation-xinjiang-detention-camps)
 
+This is not exclusive of Chinese, and Wikipedia hosts a list of [satellite map images with missing or unclear data](https://en.wikipedia.org/wiki/List_of_satellite_map_images_with_missing_or_unclear_data)
 
