@@ -2,7 +2,7 @@ Python is one of the most popular programming languages for data journalists and
 
 [A Byte of Python](https://python.swaroopch.com/) is an online book dedicated to the basics of Python. It is targeted at those with little to no experience with the language. It also comes with a [GitHub repository](https://github.com/swaroopch/byte-of-python) with exercises. 
 
-Datajournalism.com offers this introductory [Python tutorial for journalists](https://datajournalism.com/watch/python-for-journalists) using Jupyter Notebook  taught by Dutch data journalist Winny de Jong.
+[Datajournalism.com](https://datajournalism.com) offers this introductory [Python tutorial for journalists](https://datajournalism.com/watch/python-for-journalists) using Jupyter Notebook  taught by Dutch data journalist Winny de Jong.
 
 [Coding for journalist](https://coding-for-journalists.readthedocs.io/en/latest/) is another introduction to coding and the Python programming language for journalists. It is designed for people who have some grounding in data journalism already and experience with spreadsheets and databases.
 
