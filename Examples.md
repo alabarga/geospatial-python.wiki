@@ -27,3 +27,16 @@ It appears to show the structure of foreign military bases in countries includin
 ![](https://eoimages.gsfc.nasa.gov/images/imagerecords/147000/147075/amazonfires_amo_2020214.jpg)
 
 Satellites detect large numbers of fires in South America every year, but not all of these fires are of equal importance. The most problematic fires are deforestation and understory fires, which do the most lasting damage to intact rainforests. Providing more information about fire types and locations in real time  will give decision-makers better information needed to manage and respond to fires. [Read more](https://earthobservatory.nasa.gov/images/147075/a-new-tool-for-tracking-amazon-fires)
+
+## Blanked-Out Spots On China's Maps Helped Uncover Xinjiang's Camps
+Baidu offers a satellite map service much like Google's or Microsoft's. Based in China, it is subject to rigorous censorship. 
+ 
+![](https://img.buzzfeed.com/buzzfeed-static/static/2020-08/26/17/asset/b8ac59c43a18/sub-buzz-16764-1598461967-46.jpg?downsize=700%3A%2A&output-quality=auto&output-format=auto)
+
+By comparing conspiciously blanked-out areas on Baidu Maps to the corresponding regions in western mapping services, we can find what the Chines government is trying to hide.
+
+![](https://img.buzzfeed.com/buzzfeed-static/static/2020-08/26/12/asset/43bc72b63b61/sub-buzz-3313-1598445824-1.jpg?downsize=800:*&output-format=auto&output-quality=auto)
+
+Buzzfeednews used those locations to find a network of buildings bearing the hallmarks of prisons and internment camps in Xinjiang. [Read more](https://www.buzzfeednews.com/article/alison_killing/satellite-images-investigation-xinjiang-detention-camps)
+
+
