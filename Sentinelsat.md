@@ -3,6 +3,8 @@
 
 ## Sentinel-2
 
+Sentinel-2 data is multispectral with 13 bands in the visible, near infrared and shortwave infrared spectrum. These bands come in a different spatial resolution ranging from 10 m to 60 m, thus images can be categorized as high-medium resolution. While there are other higher resolution satellites available(1m to 0.5 cm), Sentinel-2 data is free and has a high revisit time (5 days) which makes it an excellent option to study environmental challenges. Here is a useful table for sentinel 2 bands colours.
+
 ![Sentinel2 bands](https://miro.medium.com/max/573/1*mlkdcjnB6NMAyYF8R6kFTA.png)
 
 ![Sentinel2 bands](https://raw.githubusercontent.com/paumillet/tutorial/e6db58e6b5ed034c019627f2cc99b2874bec9c08/sentinelsat/media/sentinel2_bands.png)
