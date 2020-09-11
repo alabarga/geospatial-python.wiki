@@ -12,6 +12,7 @@ Sentinel-2 data is multispectral with 13 bands in the visible, near infrared and
 
 ## Sentinel-5P data and characteristics
 
+![Sentinel-5P](https://miro.medium.com/max/5048/1*ZU6-Vh9kwslwXpUVNYTmJA.png)
 Sentinel-5 Precursor, or Sentinel-5P is the first mission dedicated to monitoring our atmosphere. Operating in a sun-synchronous orbit, the satellite maps a multitude of air pollutants around the globe. After launching in 2017 and subsequent calibration periods, Sentinel-5P reached its routine operations phase in early 2019.
 
 
