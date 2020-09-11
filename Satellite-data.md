@@ -2,24 +2,22 @@ There are many sources of satellite data you can use depending on your needs. So
 
 ![Sentinel](https://images.ctfassets.net/qfhr9fiom9gi/4BwxO07fpX6sqOuszlX2Rs/92a5cc8eade3ceb3541a430a7b246fc6/1_a34gMAt8DsAoi2obpChRQA.png)
 
-![](https://raw.githubusercontent.com/alabarga/geospatial-python/master/img/satellite_data_sources.png)
-
 |Type of imagery |Provider |Resolution (m) |Temporal coverage (frequency) |Temporal span |Cost |Mostly suitable for|
 |----------------|---------|---------------|------------------------------|--------------|-----|-------------------|
-|MODIS |NASA |500 |1-2 days |1999- present |Free |Vegetation monitoring, atmospheric conditions|
-|Landsat 1-8 |NASA |30 (varies) |16 days |1972- present |Free |Urban extant, land use change, vegetation monitoring, atmospheric conditions|
-|ASTER (infrared bands) |NASA, METI, ERSDAC |30 |16 days |1999- present |Free in the US |Urban extant, land use change, vegetation monitoring, atmospheric conditions|
-|CBERS 1-2 |China, Brazil |20 |26 days |1999- present |Free |Urban extant, land use change, vegetation monitoring, atmospheric conditions|
-|ICESAT/GLAS (LIDAR; elevation data only) |NSDIC |60 |91 days |2003-2009 |Free |Ice, cloud, and land elevation|
-|Skybox |Skybox Imaging, Google |0.9 |N/A |2014- present |Case-by-case |High-detail agricultural monitoring, urban-area land use, refugee movements, commodity storage, natural disasters, houses, roads, automobiles, large groups of people|
-|Planet Labs |Planet Labs |4 |N/A |2014- present |Case-by-case |High-detail agricultural monitoring, urban-area land use, refugee movements, commodity storage, natural disasters, houses, roads|
-|GeoEye-1 |DigitalGlobe |1.65 |8.3 days |2008- present |Varies; Around \$25 per km2; Grants available |High-detail agricultural monitoring, urban-area land use, refugee movements, commodity storage, natural disasters houses, roads, automobiles, large groups of people|
-|IKONOS |DigitalGlobe |3.2 |3 days |1999- present |Varies; Around \$25 per km2; Grants available |High-detail agricultural monitoring, urban-area land use, refugee movements, commodity storage, natural disasters houses|
-|Worldview 1- 3 |DigitalGlobe |1.24 |1.7 days |2007- present |Varies; Around \$25 per km2; Grants available |High-detail agricultural monitoring, urban-area land use, refugee movements, commodity storage, natural disasters houses, roads, automobiles, large groups of people|
-|Quickbird |DigitalGlobe |2.62 |2.5-5.6 days |2001- present |Varies; Around \$25 per km2; Grants available |High-detail agricultural monitoring, urban-area land use, refugee movements, commodity storage, natural disasters houses, roads, automobiles, large groups of people|
-|RapidEye |Blackbridge |6.5 |5.5 days |2009- present |Area dependent |High-detail agricultural monitoring, urban-area land use, refugee movements, commodity storage, natural disasters, houses|
-|SPOT 1-6 |Airbus |1.5 (varies) |daily |1986- present |Varies; Around \$5,000 per scene (60km x 60km) |High-detail agricultural monitoring, urban-area land use, refugee movements, commodity storage, natural disasters, houses, roads, automobiles, large groups of people|
-|Pleiades 1A- 1B |Airbus |2 |26 days (taskable to daily) |2011- present |Varies; Around \$20 per km2 |High-detail agricultural monitoring, urban-area land use, refugee movements, commodity storage, natural disasters, houses, roads, automobiles, large groups of people|
+|[MODIS](http://modis.gsfc.nasa.gov/) |NASA |500 |1-2 days |1999- present |Free |Vegetation monitoring, atmospheric conditions|
+|[Landsat 1-8](http://landsat.gsfc.nasa.gov/) |NASA |30 (varies) |16 days |1972- present |Free |Urban extant, land use change, vegetation monitoring, atmospheric conditions|
+|[ASTER](http://asterweb.jpl.nasa.gov/) (infrared bands) |NASA, METI, ERSDAC |30 |16 days |1999- present |Free in the US |Urban extant, land use change, vegetation monitoring, atmospheric conditions|
+|[CBERS 1-2](http://www.dgi.inpe.br/CDSR/) |China, Brazil |20 |26 days |1999- present |Free |Urban extant, land use change, vegetation monitoring, atmospheric conditions|
+|[ICESAT/GLAS](http://nsidc.org/data/icesat/order.html) (LIDAR; elevation data only) |NSDIC |60 |91 days |2003-2009 |Free |Ice, cloud, and land elevation|
+|[Skybox](http://www.skyboximaging.com/products/pixels) |Skybox Imaging, Google |0.9 |N/A |2014- present |Case-by-case |High-detail agricultural monitoring, urban-area land use, refugee movements, commodity storage, natural disasters, houses, roads, automobiles, large groups of people|
+|[Planet Labs](https://www.planet.com/) |Planet Labs |4 |N/A |2014- present |Case-by-case |High-detail agricultural monitoring, urban-area land use, refugee movements, commodity storage, natural disasters, houses, roads|
+|[GeoEye-1](https://www.digitalglobe.com/about-us/content-collection) |DigitalGlobe |1.65 |8.3 days |2008- present |Varies; Around \$25 per km2; Grants available |High-detail agricultural monitoring, urban-area land use, refugee movements, commodity storage, natural disasters houses, roads, automobiles, large groups of people|
+|[IKONOS](https://www.digitalglobe.com/about-us/content-collection) |DigitalGlobe |3.2 |3 days |1999- present |Varies; Around \$25 per km2; Grants available |High-detail agricultural monitoring, urban-area land use, refugee movements, commodity storage, natural disasters houses|
+|[Worldview 1-3](https://www.digitalglobe.com/about-us/content-collection) |DigitalGlobe |1.24 |1.7 days |2007- present |Varies; Around \$25 per km2; Grants available |High-detail agricultural monitoring, urban-area land use, refugee movements, commodity storage, natural disasters houses, roads, automobiles, large groups of people|
+|[Quickbird](https://www.digitalglobe.com/about-us/content-collection) |DigitalGlobe |2.62 |2.5-5.6 days |2001- present |Varies; Around \$25 per km2; Grants available |High-detail agricultural monitoring, urban-area land use, refugee movements, commodity storage, natural disasters houses, roads, automobiles, large groups of people|
+|[RapidEye](http://blackbridge.com/rapideye/) |Blackbridge |6.5 |5.5 days |2009- present |Area dependent |High-detail agricultural monitoring, urban-area land use, refugee movements, commodity storage, natural disasters, houses|
+|[SPOT 1-6](http://www.geo-airbusds.com/en/143-spot-satellite-imager) |Airbus |1.5 (varies) |daily |1986- present |Varies; Around \$5,000 per scene (60km x 60km) |High-detail agricultural monitoring, urban-area land use, refugee movements, commodity storage, natural disasters, houses, roads, automobiles, large groups of people|
+|[Pleiades 1A-1B](http://www.geo-airbusds.com/pleiades/) |Airbus |2 |26 days (taskable to daily) |2011- present |Varies; Around \$20 per km2 |High-detail agricultural monitoring, urban-area land use, refugee movements, commodity storage, natural disasters, houses, roads, automobiles, large groups of people|
 
 ## Sentinel-2
 
