@@ -1,3 +1,4 @@
+There are many sources of satellite data you can use depending on your needs. Some platforms will let you view the data in your browser, some offer download options so you can process it and extract meaningful insights. Some focus on open (free) satellite imagery, some focus on the highest resolution satellite imagery available for purchase.If you are wondering which providers has the most up-to-date satellite imagery, the highest resolution, or the largest library for open data, we have answers.
 
 ![Sentinel](https://images.ctfassets.net/qfhr9fiom9gi/4BwxO07fpX6sqOuszlX2Rs/92a5cc8eade3ceb3541a430a7b246fc6/1_a34gMAt8DsAoi2obpChRQA.png)
 
@@ -27,3 +28,6 @@ This enables Sentinel-5P to take one full picture of the entire Earth’s surfac
 However, the orbit pattern has some variation. Each day, the satellite orbit shifts a bit further eastward, so two images of the same location for consecutive days also have slightly different ground coverage. After 16 days, the satellite passes over the exact same geographical point on the ground again, restarting the orbit sequence.
 
 Sentinel-5P data products are delivered by ESA in [netcdf](https://en.wikipedia.org/wiki/NetCDF) data format, as one long image strip per earth orbit—14 per day. Depending on the data product, they vary in file size between 0.1 to 2 GB, as each product contains a variety of quality bands, ancillary data, and sensor parameters.
+
+- https://www.skywatch.com/blog/free-sources-of-satellite-data
+- https://gisgeography.com/free-satellite-imagery-data-list/
