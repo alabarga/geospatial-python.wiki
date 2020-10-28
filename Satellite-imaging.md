@@ -12,7 +12,7 @@ Satpy operates on data from earth-observing satellite instruments. The data
 can be used to study changes in the atmosphere, vegetation, oceans,
 pollution, and many others.
 
-<img src="../assets/GOES-16_ABI_RadF_true_color_20180910_170031_GOES-East.small.png" alt="GOES-16 ABI Full Disk True Color" width="400"/>
+<img src="https://raw.githubusercontent.com/alabarga/geospatial-python/master/assets/GOES-16_ABI_RadF_true_color_20180910_170031_GOES-East.small.png" alt="GOES-16 ABI Full Disk True Color" width="400"/>
 
 ## Geostationary versus Polar-orbiting
 
@@ -29,10 +29,10 @@ much more of the Earth, but it takes longer to get all of this coverage.
         <th style="text-align:center">Polar-orbiting</th>
     <tr>
         <td>
-            <video width="320" height="240" controls src="../assets/geostationary_orbit.mp4"></video>
+            <video width="320" height="240" controls src="https://raw.githubusercontent.com/alabarga/geospatial-python/master/assets/geostationary_orbit.mp4"></video>
         </td>
         <td>
-            <video width="320" height="240" controls src="../assets/polar_orbit_with_path.mp4"></video>
+            <video width="320" height="240" controls src="https://raw.githubusercontent.com/alabarga/geospatial-python/master/assets/polar_orbit_with_path.mp4"></video>
         </td>
     </tr>
 </table>
@@ -49,11 +49,11 @@ thought of as a 2D image of pixels.
 <table>
     <tr>
         <td>
-            <img src="../assets/array_print_10.png" alt="Array Values" width="300"/>
+            <img src="https://raw.githubusercontent.com/alabarga/geospatial-python/master/assets/array_print_10.png" alt="Array Values" width="300"/>
         </td>
         <td><font size="30px">&rarr;</font></td>
         <td>
-            <img src="../assets/array_imshow_10.png" alt="Array Plot" width="300"/>
+            <img src="https://raw.githubusercontent.com/alabarga/geospatial-python/master/assets/array_imshow_10.png" alt="Array Plot" width="300"/>
         </td>
     </tr>
 </table>
@@ -70,7 +70,7 @@ rectangular area.
 
 If you are familiar with projections, we'll get to those later.
 
-<img src="../assets/goes16_abi_cartopy_florida.png" alt="ABI over Florida using Cartopy" width="300"/>
+<img src="https://raw.githubusercontent.com/alabarga/geospatial-python/master/assets/goes16_abi_cartopy_florida.png" alt="ABI over Florida using Cartopy" width="300"/>
 
 ## Bands
 
@@ -82,7 +82,7 @@ have multiple bands or channels where each one measures a specific wavelength
 of the electromagnetic spectrum. Each band can show us something different
 about the Earth.
 
-<img src="../assets/goes16_abi_4channel_montage.png" alt="ABI C01/C04/C07/C16" width="300"/>
+<img src="https://raw.githubusercontent.com/alabarga/geospatial-python/master/assets/goes16_abi_4channel_montage.png" alt="ABI C01/C04/C07/C16" width="300"/>
 
 ## Sectors
 
@@ -97,6 +97,6 @@ ABI instrument has 4 sectors:
 
 The below image shows these different sectors and how quickly GOES-16 ABI records data for them. The colors on the image indicate how much of the Earth each data pixel measures.
 
-<img src="../assets/goes16_sectors.png" alt="GOES-16 ABI Sectors" width="300"/>
+<img src="https://raw.githubusercontent.com/alabarga/geospatial-python/master/assets/goes16_sectors.png" alt="GOES-16 ABI Sectors" width="300"/>
 
 <sub>Credit: Mat Gunshor, CIMSS</sub>
