@@ -2,6 +2,27 @@ In recent years, data-driven investigative journalism have emerged as an accepte
 
 Many times, these data stories are told better with visualizations, and maps are the best way to show geographic data—and most stories have a location element. Finding and filtering data is an important part of data-driven journalism, but the visualization is often how it is consumed by the reader.
 
+
+“Through the correct application of cartography, a well-designed map communicates its message clearly and provides a pleasing user experience. We believe that the eight principles in this booklet are fundamental to map design”.
+
+I have created these principles with a quick summary but the reader is encouraged to look further online.
+
+1.          Understanding of user requirements: Who and for what purpose is the map for? What message is trying to be communicated? What information is or isn’t needed?
+
+2.             Consideration of display formats: How is the map to be displayed? What is the output and what scale, resolution, interactivity and functionality options are required. When creating the map at the beginning the creator should have the end product in mind.
+
+3.             A clear visual hierarchy: The creator must prioritise the importance of the all the information on the map, distinguishing between the most important elements on the map which should be emphasised and background information.
+
+4.            Simplicity: Unnecessary information and clutter detracts from the map and can divert attention from the real message. Does certain information even need to be on the map? If not then get rid, ‘Less is more’, (Miles van der Rohe).
+
+5.            Legibility: The message must be presented on the map in a way that is readable, understandable and recognisable. Key to this is colour and size of symbols and text and its contrast with each other and the background, People already have preconceptions of how things should appear on a map i.e. water is blue and the creator must work to these.
+
+6.              Consistency: On the map itself the same symbol should be used consistently to portray a sense of priority, location awareness and scale. Familiarity breads confidence.
+
+7.              Accessibility: Consider distribution formats, user abilities or disabilities (sight /colour blindness?), cost and intuitiveness in use. Assume the user has no cartographic or technical understanding.
+
+8.              Good composition: This consists of the maps relationship to all other information included in the overall product such as scale bar, legend, accompanying text. All information should be harmonious and work together to provide a clear picture of the message. The aim is to achieve balance and also to draw the attention of the reader to what the reader should view first. Where is the eye first drawn?
+
 Mapping with points
 
 ![](https://onlinejournalismblog.files.wordpress.com/2015/08/crime-map-stoke.png)
