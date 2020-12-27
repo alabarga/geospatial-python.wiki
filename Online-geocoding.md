@@ -9,6 +9,12 @@ Geocoding is a common need when working with data as you may only have human-rea
 
 Aside: in the example just given we’ve the term “London” has been converted to a point with a single Latitude and Longitude. Of course, London (the City in the UK) covers a significant area and so a polygon would be a better representation. However, for most purposes a single point is all we need.
 
+https://www.geofabrik.de/data/geocoding.html
+https://opencagedata.com/demo
+https://locationiq.com/docs
+https://maps.locationiq.com/web_leaflet.php#zoom=12&lat=51.8363&lon=107.5838
+https://towardsdatascience.com/geocoding-and-reverse-geocoding-using-python-36a6ad275535
+
 In theory, to do geocoding we just need a database that lists place names and their corresponding coordinates. Several, such open databases exist including geonames and OpenStreetMap.
 
 However, we don’t want to have to do the lookups ourselves – that would either involve programming or a lot of very tedious scrolling.
