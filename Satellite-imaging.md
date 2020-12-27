@@ -100,3 +100,10 @@ The below image shows these different sectors and how quickly GOES-16 ABI record
 <img src="https://raw.githubusercontent.com/alabarga/geospatial-python/master/assets/goes16_sectors.png" alt="GOES-16 ABI Sectors" width="300"/>
 
 <sub>Credit: Mat Gunshor, CIMSS</sub>
+
+Satellite imagery is a measurement of reflectance from the earth’s surface (or how effective the earth is at reflecting light and other radiant energy). Behind each raw pixel, there is a number that relates to the bands on the electromagnetic spectrum.
+The electromagnetic spectrum. Credit: NASA
+
+![](https://citizenevidence.org/wp-content/uploads/2020/03/ELSpectrum.jpg)
+
+While the bands measured can cover a very large range of light reflecting that is imperceptible to the human eye, the most commonly thought of satellite imagery is natural colour imagery, or imagery that measures the visible spectrum. However, combining bands in different ways beyond natural colour can reveal many different things about the surface. 
